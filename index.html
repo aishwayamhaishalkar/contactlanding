@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive & Accessible Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Aish’s Landing Page 🚀</h1>
+      <p>Fully responsive, accessible, and smooth — built with love and code.</p>
+      <a href="#contact" class="btn">Contact Me</a>
+    </div>
+  </header>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Me</h2>
+    <form id="contactForm" novalidate>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+      <span class="error" id="nameError"></span>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="your@email.com" required>
+      <span class="error" id="emailError"></span>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+      <span class="error" id="messageError"></span>
+
+      <button type="submit">Send Message</button>
+      <p class="success" id="successMsg"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Aishwaya | Made with 💛 in VS Code</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
